@@ -1,0 +1,2 @@
+# Shopify-Theme-Customization-using-Shopify-Liquid-HTML-CSS-and-JavaScript.
+Shopify Theme Customization Project  This repository contains Shopify theme customization work.  Features: - Custom Shopify sections - Custom product template - Product personalization option - Responsive design for mobile and desktop - Clean and optimized code  Technologies Used: - Shopify Liquid - HTML - CSS - JavaScript  Purpose.
